@@ -5,7 +5,7 @@ const stories = [
 'They tested three commercial systems that classified faces as male or female. Error rates reached 34.7% for darker-skinned women. For lighter-skinned men the highest was 0.8%. The study examined gender classification, a different task from matching a face to an identity. Its binary labels also illustrate a limit of the exercise. A face cannot tell us how someone identifies.',
 'There is a practical lesson here for anyone commissioning AI. Before a vendor presents an average, ask to see the smallest group in the test set. How many examples did it contain? Who decided which answer counted as correct? What happens to a person when the system is wrong?',
 'For a photo app that wants to suggest pronouns, the last question might settle the entire purchase. Giving people a text field would cost less and let them answer for themselves.',
-'<a href="https://proceedings.mlr.press/v81/buolamwini18a.html">Read the original Gender Shades paper ↗</a>'],
+'<a href="https://proceedings.mlr.press/v81/buolamwini18a.html">Read the original Gender Shades paper</a>'],
 ['Technology','The woman who made chips easier to design','Lynn Conway helped students turn drawings into working silicon.',
 'In the 1970s a student could write a program, run it and learn from the result. Designing a chip meant negotiating an entirely different relationship with a factory. A single experimental design could scarcely justify the expense of a production run.',
 'Lynn Conway and Carver Mead taught designers to work with simplified geometric rules. A wire could be described in multiples of a unit called lambda. Change the unit and the drawing could adapt to a different manufacturing scale within the limits of the process.',

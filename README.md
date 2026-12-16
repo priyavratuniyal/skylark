@@ -2,27 +2,29 @@
 
 [Read The Heights Issue](https://skylarkbyher.vercel.app/)
 
-Skylark is an independent digital magazine about women reaching new heights. Issue 02 features eight stories across adventure, culture, sport, society and the natural world. Readers can browse by topic, switch between grid and list views, search both issues and save articles locally.
+Skylark is an independent digital magazine about women reaching new heights. Issue 02 features eight stories across adventure, culture, sport, society and the natural world. Desktop readers turn through a two-page edition with the arrow buttons or keyboard. Phones show individual stories with horizontal swipes and vertical scrolling. Use Aa+ on desktop for a continuous large-type view. Both issues support full-text search and local bookmarks.
 
 ## Preview locally
 
 Run this command from the repository root with Python 3 installed.
 
 ```sh
-python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
+python3 -m http.server 3000 --bind 127.0.0.1 --directory dist
 ```
 
-Open [the local homepage](http://127.0.0.1:8000/). There is no build step or package installation.
+Open [the local homepage](http://127.0.0.1:3000/). There is no build step or package installation.
 
 ## Edit the magazine
 
-- `dist/issue.js` holds the current stories, illustrations and source links. Keep each article ID stable so links and bookmarks continue to work.
+- `dist/issue.js` holds the current stories, photo credits and source links. Keep each article ID stable so links and bookmarks continue to work.
 - `dist/stories.js` and the numbered JPEGs contain Issue 01. Its numeric links and saved stories depend on the original array order.
-- `dist/app.js` handles navigation, cover selection, search, bookmarks and the grid/list switch. The first story is the cover. The features array determines the carousel order.
+- `dist/app.js` handles the cover, page turns, contents, search and bookmarks. Each feature has an opening spread and a reading spread. The headlines and quotes in this file should match the stories in issue.js.
 - `dist/index.html` and `dist/style.css` define the masthead, icon set, typography and responsive layout. The script renders trusted editorial HTML.
-- `dist/dm-sans.woff2` is the locally hosted DM Sans variable font. Its SIL Open Font License is in `dist/OFL.txt`.
+- `dist/dm-sans.woff2` is the locally hosted DM Sans variable font. Bodoni Moda is hosted locally in roman and italic styles. See `dist/OFL.txt` and `dist/Bodoni-OFL.txt` for the licenses.
 
 ## Check changes
+
+Run `node tests/reader.cjs` with Playwright and Chromium installed. The test checks production by default. Set `TEST_URL=http://127.0.0.1:3000/` for local tests and `CHROMIUM_PATH` to use a system browser.
 
 Open the homepage on desktop and mobile. Use the arrow buttons or swipe to move between features. Open a story, save it and reload. Verify it appears in the saved list. Search for “Junko” and “Gebru” to check both issues. Test the previous issue at `/#Archive` and the original cover at `/#0`.
 
@@ -32,7 +34,7 @@ Publish only the contents of `dist/` as static files. Vercel production and the 
 
 ## Images
 
-Issue 02 uses AI-generated editorial illustrations. These are visual interpretations of the stories and do not establish the appearance of any historical subject.
+Issue 02 uses [Unsplash photographs](https://skylarkbyher.vercel.app/#Credits) as thematic illustrations. The photographer names and original URLs are in `dist/issue.js`. The cover portrait is by Ayo Ogunseinde.
 
 Issue 01 uses [Unsplash](https://unsplash.com/license) photographs.
 

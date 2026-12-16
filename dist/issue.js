@@ -1,8 +1,8 @@
 // Issue 02. Paths and saved stories use the stable slug.
 const issue = [
 {
- id:'everest', category:'Adventure', title:'One place left on Everest', split:'on Everest',
- image:'summit.webp', alt:'A mountaineer in a vermilion parka looks across the Himalayas at sunrise.',
+ id:'everest', category:'Adventure', title:'One place left on Everest',
+ image:'everest.jpg', alt:'Snow peaks catching the last light above the clouds',
  deck:'Two women, one summit spot. How Junko Tabei and a teammate tried to give each other the climb of a lifetime.',
  source:['Junko Tabei in conversation with Outside','https://www.outsideonline.com/outdoor-adventure/climbing/junko-tabei-anniversary?scope=anon'],
  body:[
@@ -17,8 +17,8 @@ const issue = [
  ], heading:3
 },
 {
- id:'valaida', category:'Culture', title:'The trouble with “Little Louis”', split:'“Little Louis”',
- image:'feature-0.webp', alt:'A jazz player lifts a brass trumpet against a golden backdrop.',
+ id:'valaida', category:'Culture', title:'The trouble with “Little Louis”',
+ image:'valaida.jpg', alt:'A musician playing trumpet in low light',
  deck:'A listening exercise in three passes, starring the trumpet, the feet and the extraordinary range of Valaida Snow.',
  source:['National Museum of African American History and Culture','https://nmaahc.si.edu/explore/stories/stage-belonged-her'],
  body:[
@@ -32,8 +32,8 @@ const issue = [
  ], heading:2
 },
 {
- id:'deep', category:'Sport', title:'A second life at 101 metres', split:'at 101 metres',
- image:'feature-1.webp', alt:'A freediver descends through the blue below the surface.',
+ id:'deep', category:'Sport', title:'A second life at 101 metres',
+ image:'deep.jpg', alt:'A freediver suspended in blue water',
  deck:'Natalia Molchanova found her sport at forty. Her strangest competitive gift was the ability to be still.',
  source:['ABC News on Molchanova’s career','https://www.abc.net.au/news/2015-08-06/free-diving-champion-feared-dead-in-waters-off-ibiza/6676312'],
  body:[
@@ -47,8 +47,8 @@ const issue = [
  ], heading:2
 },
 {
- id:'seedling', category:'Planet', title:'Pay me when the tree lives', split:'the tree lives',
- image:'feature-2.webp', alt:'Hands cupping a sapling and a small mound of soil.',
+ id:'seedling', category:'Planet', title:'Pay me when the tree lives',
+ image:'seedling.jpg', alt:'Two pairs of hands planting a seedling',
  deck:'Wangari Maathai moved the payday for growing a forest. It changed whose work came into view.',
  source:['YES! Magazine on the Green Belt Movement','https://www.yesmagazine.org/issue/media/2005/03/26/the-green-belt-movement-the-story-of-wangari-maathai'],
  body:[
@@ -63,7 +63,7 @@ const issue = [
 },
 {
  id:'fossils', category:'Planet', title:'A brief history of prehistoric poo',
- image:'feature-3.webp', alt:'A fossil hunter on a beach beneath high cliffs in Dorset.',
+ image:'fossils.jpg', alt:'The natural arch of Durdle Door in Dorset',
  deck:'Mary Anning looked past the spectacular skeletons of the Jurassic coast and found evidence of lunch.',
  source:['Lyme Regis Museum on coprolites','https://www.lymeregismuseum.co.uk/fossil-facts/coprolites/'],
  body:[
@@ -78,7 +78,7 @@ const issue = [
 },
 {
  id:'tape', category:'Culture', title:'The future came on sticky tape',
- image:'culture-0.webp', alt:'A hand at the controls of a reel-to-reel tape machine.',
+ image:'tape.jpg', alt:'A reel-to-reel tape recorder',
  deck:'Inside Delia Derbyshire’s studio, where a science-fiction bassline could be measured with a ruler.',
  source:['BBC History on the Radiophonic Workshop','https://www.bbc.co.uk/historyofthebbc/100-voices/pioneering-women/women-of-the-workshop'],
  body:[
@@ -93,7 +93,7 @@ const issue = [
 },
 {
  id:'papad', category:'Society', title:'The boardroom was a rooftop',
- image:'culture-1.webp', alt:'Women rolling rounds of papad on wooden boards in the sun.',
+ image:'papad.jpg', alt:'A rolling pin and a round of dough',
  deck:'Seven women in Mumbai borrowed eighty rupees. Decades later their business had a peculiar question for its members. Cash or gold?',
  source:['World Bank case study of Lijjat Papad (PDF)','https://documents1.worldbank.org/curated/en/137931468259467850/pdf/514550WP0IN0Li10Box342028B01PUBLIC1.pdf'],
  body:[
@@ -108,7 +108,7 @@ const issue = [
 },
 {
  id:'barkley', category:'Sport', title:'The race where you tear up books',
- image:'culture-2.webp', alt:'A distance runner in a red vest against a clear blue sky.',
+ image:'barkley.jpg', alt:'Motion blur around runners on a course',
  deck:'To prepare for one of the world’s hardest footraces, Jasmin Paris needed a supply of old magazines.',
  source:['Guinness World Records interviews Jasmin Paris','https://www.guinnessworldrecords.com/news/2024/7/meet-the-only-female-runner-to-finish-one-of-the-most-extreme-marathons-ever'],
  body:[
@@ -121,4 +121,48 @@ const issue = [
  'That margin gives a strange value to the little rehearsals. Spend twenty extra seconds rummaging in a pocket on each loop and you have used a hundred seconds. A whole historic finish could fit in the difference between two pockets.'
  ], heading:2
 }
+]
+
+// Individual Unsplash sources, in cover, letter and story order.
+const photos = [
+  [
+    "Ayo Ogunseinde",
+    "https://unsplash.com/photos/woman-wearing-yellow-halter-top-whipping-hair-MLDQVQL_4_0"
+  ],
+  [
+    "Cristobal Baeza",
+    "https://unsplash.com/photos/womans-hair-covering-her-face-near-body-of-water-FcQkpOUTyWI"
+  ],
+  [
+    "Weichao Deng",
+    "https://unsplash.com/photos/a-snow-covered-mountain-with-clouds-in-the-sky-eyn0LjpNWV4"
+  ],
+  [
+    "Chris Bair",
+    "https://unsplash.com/photos/person-playing-trumpet-during-night-time-A10y2Eq7OHY"
+  ],
+  [
+    "Ibrahim Mohamed",
+    "https://unsplash.com/photos/man-in-black-wet-suit-under-blue-sky-DT4S4fCze9s"
+  ],
+  [
+    "Hammilton Ojijo",
+    "https://unsplash.com/photos/two-pairs-of-hands-planting-a-small-green-seedling-OQC1dP2fL80"
+  ],
+  [
+    "Andy Holmes",
+    "https://unsplash.com/photos/rock-formation-near-calm-seat-under-white-sky-at-dytime-y6HhIebVoq0"
+  ],
+  [
+    "Niklas König",
+    "https://unsplash.com/photos/vintage-reel-to-reel-stereo-recorder-with-controls-lqy07Ffdkoc"
+  ],
+  [
+    "Usman Yousaf",
+    "https://unsplash.com/photos/brown-wooden-rolling-pin-on-brown-wooden-table-dRjvM9NpUvg"
+  ],
+  [
+    "Pierre-Antoine FRANCK",
+    "https://unsplash.com/photos/runners-in-motion-during-a-race-W2pBsQaT6FQ"
+  ]
 ]
